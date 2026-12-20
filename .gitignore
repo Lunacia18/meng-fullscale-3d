@@ -1,0 +1,23 @@
+# Blender backups & temp files
+*.blend1
+*.blend2
+*.blend3
+*.blend@
+quit.blend
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Work-in-progress / temporary outputs
+renders/wip/
+*.tmp
+*.bak
+*~
+
+# OS & Editor metadata
+.DS_Store
+Thumbs.db
